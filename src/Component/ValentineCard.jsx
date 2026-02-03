@@ -23,7 +23,7 @@ export default function ValentineCard() {
         {/* Card top image */}
         <img src={bgImage} alt="Valentine Heart" style={styles.topImage} />
 
-        <h1 style={styles.heading}>💖 Can you be my Valentine? 💖</h1>
+        <h1 style={styles.heading}>💖 Will you be my Valentine? 💖</h1>
 
         <div style={styles.buttons}>
           {/* YES Button */}
